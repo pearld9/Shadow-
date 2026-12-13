@@ -1,0 +1,6 @@
+{
+  "name": "SHADOW",
+  "description": "AI-powered digital identity intelligence and cybersecurity platform. The unseen, understood.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
